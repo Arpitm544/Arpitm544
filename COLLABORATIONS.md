@@ -1,6 +1,6 @@
 # Other public collaborations
 
-My contributions are grouped by the repository where GitHub lists them. This companion index covers public team projects and repositories where I couldn’t verify a project-wide open-source license. Pull requests refresh automatically. Other activity was last checked on **4 December 2026**.
+My contributions are grouped by the repository where GitHub lists them. This companion index covers public team projects and repositories where I couldn’t verify a project-wide open-source license. Pull requests, issues I open, and submitted PR reviews refresh automatically every 15 minutes. The comment and commit archive was last checked on **4 December 2026**.
 
 [Open-source contributions](CONTRIBUTIONS.md) · [GitHub profile](https://github.com/Arpitm544)
 
@@ -73,15 +73,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 </details>
 <!-- /profile:project -->
 
-<details>
-<summary>Issues I opened (4)</summary>
 
-- [#10 Preferred cities receive no ranking boost over other domestic cities](https://github.com/prakashramav/jobpilot/issues/10) · closed
-- [#9 Workable jobs are routed through the Greenhouse form filler](https://github.com/prakashramav/jobpilot/issues/9) · open
-- [#8 Dry-run failures are recorded as successful review-ready applications](https://github.com/prakashramav/jobpilot/issues/8) · open
-- [#7 Backend startup fails because `Set` is undefined in scoring service](https://github.com/prakashramav/jobpilot/issues/7) · open
-
-</details>
 
 <details>
 <summary>Conversation comments (2)</summary>
@@ -189,12 +181,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 <!-- /profile:project -->
 
-<details>
-<summary>Issues I opened (1)</summary>
 
-- [#32 lack of o\]](https://github.com/TrainingCampPST/gitoperations/issues/32) · closed
-
-</details>
 
 ## [openai/plugins](https://github.com/openai/plugins)
 
@@ -202,12 +189,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 <!-- /profile:project -->
 
-<details>
-<summary>Submitted reviews (1)</summary>
 
-- [#279 \[codex\] Add Dropbox plugin](https://github.com/openai/plugins/pull/279#pullrequestreview-4461332538) · changes requested
-
-</details>
 
 <!-- profile:more-projects -->
 
@@ -340,3 +322,225 @@ GitHub also finds my merged [mcp-use greeting-card commit](https://github.com/mc
 
 </details>
 <!-- /profile:personal-projects -->
+
+<!-- profile:activity -->
+## Issues and PR reviews
+
+### [Arpitm544/LifeOS](https://github.com/Arpitm544/LifeOS)
+
+<details>
+<summary>Submitted reviews (4)</summary>
+
+
+- [#8 feat(backend): full chat pipeline, Capacity Guard, insights, reminder worker and CORS](https://github.com/Arpitm544/LifeOS/pull/8#pullrequestreview-5906930136) · approved
+
+- [#5 feat: implement Personal Orbit frontend](https://github.com/Arpitm544/LifeOS/pull/5#pullrequestreview-5904434962) · commented
+
+- [#5 feat: implement Personal Orbit frontend](https://github.com/Arpitm544/LifeOS/pull/5#pullrequestreview-5904434796) · commented
+
+- [#5 feat: implement Personal Orbit frontend](https://github.com/Arpitm544/LifeOS/pull/5#pullrequestreview-5904434210) · commented
+
+
+</details>
+
+### [Arpitm544/Research-Brief-Builder](https://github.com/Arpitm544/Research-Brief-Builder)
+
+<details>
+<summary>Issues I opened (4)</summary>
+
+
+- [#13 Route chat requests to search or fetch based on URL](https://github.com/Arpitm544/Research-Brief-Builder/issues/13) · closed
+
+- [#7 Make brief handoff easier to read and use](https://github.com/Arpitm544/Research-Brief-Builder/issues/7) · closed
+
+- [#5 Replace Brave live search with Browserbase](https://github.com/Arpitm544/Research-Brief-Builder/issues/5) · closed
+
+- [#2 Improve research brief evidence handling and source retrieval](https://github.com/Arpitm544/Research-Brief-Builder/issues/2) · closed
+
+
+</details>
+
+### [Arpitm544/ripple-grid-counter](https://github.com/Arpitm544/ripple-grid-counter)
+
+<details>
+<summary>Issues I opened (1)</summary>
+
+
+- [#1 Box background does not turn red when value reaches 15 or higher](https://github.com/Arpitm544/ripple-grid-counter/issues/1) · closed
+
+
+</details>
+
+### [Arpitm544/Semantic-Product-Search-Engine](https://github.com/Arpitm544/Semantic-Product-Search-Engine)
+
+<details>
+<summary>Submitted reviews (11)</summary>
+
+
+- [#39 Explain why each search result ranked where it did](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/39#pullrequestreview-6037163716) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036940945) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036936890) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036935872) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036935000) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036933692) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036932992) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036932148) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036931457) · commented
+
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38#pullrequestreview-6036930847) · commented
+
+- [#19 Feature/collections preferences comparisons alerts](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/19#pullrequestreview-5720854751) · commented
+
+
+</details>
+
+### [Arpitm544/TaskNest](https://github.com/Arpitm544/TaskNest)
+
+<details>
+<summary>Submitted reviews (47)</summary>
+
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613239831) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613140982) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613139353) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613137505) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613135835) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613134070) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613132633) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613095262) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613083260) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613081662) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613080389) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613079150) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613077326) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613075834) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613074607) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613073118) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613071842) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613068724) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613067182) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613065749) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613064402) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613062504) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613060675) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613058825) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613056449) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613055283) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613053187) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613050762) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613049020) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613047561) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613046094) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613044824) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613043492) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613041069) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613039675) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613038227) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613036451) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613033054) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613030849) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613029178) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613027587) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613025863) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613024255) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613022449) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613020723) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613018991) · commented
+
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2#pullrequestreview-5613017427) · commented
+
+
+</details>
+
+### [openai/plugins](https://github.com/openai/plugins)
+
+<details>
+<summary>Submitted reviews (1)</summary>
+
+
+- [#279 \[codex\] Add Dropbox plugin](https://github.com/openai/plugins/pull/279#pullrequestreview-4461332538) · changes requested
+
+
+</details>
+
+### [prakashramav/jobpilot](https://github.com/prakashramav/jobpilot)
+
+<details>
+<summary>Issues I opened (4)</summary>
+
+
+- [#10 Preferred cities receive no ranking boost over other domestic cities](https://github.com/prakashramav/jobpilot/issues/10) · closed
+
+- [#9 Workable jobs are routed through the Greenhouse form filler](https://github.com/prakashramav/jobpilot/issues/9) · open
+
+- [#8 Dry-run failures are recorded as successful review-ready applications](https://github.com/prakashramav/jobpilot/issues/8) · open
+
+- [#7 Backend startup fails because \`Set\` is undefined in scoring service](https://github.com/prakashramav/jobpilot/issues/7) · open
+
+
+</details>
+
+### [TrainingCampPST/gitoperations](https://github.com/TrainingCampPST/gitoperations)
+
+<details>
+<summary>Issues I opened (1)</summary>
+
+
+- [#32 lack of o\]](https://github.com/TrainingCampPST/gitoperations/issues/32) · closed
+
+
+</details>
+<!-- /profile:activity -->

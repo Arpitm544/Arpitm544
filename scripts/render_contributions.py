@@ -64,7 +64,7 @@ def archive(text, prs):
     return region(text, "more-projects", "\n\n".join(extra))
 
 
-def render(prs, root):
+def render(prs, root, activity=None):
     """Render a complete public PR snapshot. Leave unchanged files untouched."""
     root = Path(root)
     names = ["README.md", "CONTRIBUTIONS.md", "COLLABORATIONS.md"]
@@ -81,6 +81,10 @@ def render(prs, root):
         else:
             collaborations.append(pr)
 
+    if activity is not None:
+        upstream = activity_archive(upstream, activity, True)
+        other = activity_archive(other, activity, False)
+
     upstream = archive(upstream, external)
     other = archive(other, collaborations)
     groups = [project_pulls(owned[repo], f"{repo} ({len(owned[repo])})") for repo in sorted(owned, key=str.casefold)]
@@ -88,7 +92,7 @@ def render(prs, root):
     other = region(other, "personal-projects", own_text)
 
     counts = Counter(pr["state"] for pr in external)
-    projects = len(set(re.findall(r"^## \[([^\]]+)\]\(https://github\.com/", upstream, re.M | re.I)))
+    projects = len(set(re.findall(r"^#{2,3} \[([^\]]+)\]\(https://github\.com/", upstream, re.M | re.I)))
     issues = sum(map(int, re.findall(r"<summary>Issues I opened \((\d+)\)</summary>", upstream)))
     reviews = sum(map(int, re.findall(r"<summary>Submitted reviews \((\d+)\)</summary>", upstream)))
     summary = (
@@ -116,3 +120,36 @@ def render(prs, root):
     for name, content in zip(names, (profile, upstream, other)):
         if content != original[name]:
             (root / name).write_text(content, encoding="utf-8")
+
+
+def activity_archive(text, activity, licensed):
+    """Replace dated issue/review lists with a complete current public snapshot."""
+    text = re.sub(
+        r"<details>\n<summary>(?:Issues I opened|Submitted reviews) \(\d+\)</summary>.*?</details>",
+        "", text, flags=re.S,
+    )
+    start = "<!-- profile:activity -->"
+    if start not in text:
+        text = text.rstrip() + "\n\n" + start + "\n<!-- /profile:activity -->\n"
+    groups = defaultdict(list)
+    for item in activity:
+        own = item["repo"].split("/")[0].casefold() == OWNER.casefold()
+        if (item["licensed"] and not own) == licensed:
+            groups[item["repo"]].append(item)
+    lines = ["## Issues and PR reviews"]
+    for repo in sorted(groups, key=str.casefold):
+        lines.append(f"### [{repo}](https://github.com/{repo})")
+        for kind, label in [("issue", "Issues I opened"), ("review", "Submitted reviews")]:
+            records = sorted((a for a in groups[repo] if a["kind"] == kind),
+                             key=lambda a: (a.get("submittedAt") or a["createdAt"], a["url"]),
+                             reverse=True)
+            if not records:
+                continue
+            lines.append(f"<details>\n<summary>{label} ({len(records)})</summary>\n")
+            for record in records:
+                title = escape(" ".join(record["title"].split()), quote=False)
+                title = re.sub(r"([\\\[\]*_`~|])", r"\\\1", title)
+                status = record["state"].lower().replace("_", " ")
+                lines.append(f"- [#{record['number']} {title}]({record['url']}) · {status}")
+            lines.append("\n</details>")
+    return region(text, "activity", "\n\n".join(lines))
