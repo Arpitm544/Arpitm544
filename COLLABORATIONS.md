@@ -1,11 +1,12 @@
 # Other public collaborations
 
-My contributions are grouped by the repository where GitHub lists them. This companion index covers public team projects and repositories where I couldn’t verify a project-wide open-source license. Last checked **4 December 2026**.
+My contributions are grouped by the repository where GitHub lists them. This companion index covers public team projects and repositories where I couldn’t verify a project-wide open-source license. Pull requests refresh automatically. Other activity was last checked on **4 December 2026**.
 
 [Open-source contributions](CONTRIBUTIONS.md) · [GitHub profile](https://github.com/Arpitm544)
 
 ## [PriyanshuPandey008/CodePilot_Ai](https://github.com/PriyanshuPandey008/CodePilot_Ai)
 
+<!-- profile:project PriyanshuPandey008/CodePilot_Ai -->
 <details>
 <summary>Pull requests (10)</summary>
 
@@ -21,6 +22,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 - [#16 added more files in backend](https://github.com/PriyanshuPandey008/CodePilot_Ai/pull/16) · merged
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Git history (28 commits)</summary>
@@ -58,6 +60,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 ## [prakashramav/jobpilot](https://github.com/prakashramav/jobpilot)
 
+<!-- profile:project prakashramav/jobpilot -->
 <details>
 <summary>Pull requests (5)</summary>
 
@@ -68,6 +71,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 - [#11 Fix undefined Set annotation in scoring service](https://github.com/prakashramav/jobpilot/pull/11) · closed without merge
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Issues I opened (4)</summary>
@@ -101,6 +105,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 ## [PriyanshuPandey008/CodePilot-Group26-](https://github.com/PriyanshuPandey008/CodePilot-Group26-)
 
+<!-- profile:project PriyanshuPandey008/CodePilot-Group26- -->
 <details>
 <summary>Pull requests (3)</summary>
 
@@ -109,6 +114,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 - [#4 login-signup added](https://github.com/PriyanshuPandey008/CodePilot-Group26-/pull/4) · merged
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Git history (9 commits)</summary>
@@ -127,6 +133,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 ## [bhumisachdev12/Phonebook-Project](https://github.com/bhumisachdev12/Phonebook-Project)
 
+<!-- profile:project bhumisachdev12/Phonebook-Project -->
 <details>
 <summary>Pull requests (2)</summary>
 
@@ -134,6 +141,7 @@ My contributions are grouped by the repository where GitHub lists them. This com
 - [#6 Arpit](https://github.com/bhumisachdev12/Phonebook-Project/pull/6) · merged
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Git history (6 commits)</summary>
@@ -149,12 +157,14 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 ## [PriyanshuPandey008/CodePilot-Gropu26-](https://github.com/PriyanshuPandey008/CodePilot-Gropu26-)
 
+<!-- profile:project PriyanshuPandey008/CodePilot-Gropu26- -->
 <details>
 <summary>Pull requests (1)</summary>
 
 - [#1 code](https://github.com/PriyanshuPandey008/CodePilot-Gropu26-/pull/1) · merged
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Git history (11 commits)</summary>
@@ -175,6 +185,10 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 ## [TrainingCampPST/gitoperations](https://github.com/TrainingCampPST/gitoperations)
 
+<!-- profile:project TrainingCampPST/gitoperations -->
+
+<!-- /profile:project -->
+
 <details>
 <summary>Issues I opened (1)</summary>
 
@@ -184,6 +198,10 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 ## [openai/plugins](https://github.com/openai/plugins)
 
+<!-- profile:project openai/plugins -->
+
+<!-- /profile:project -->
+
 <details>
 <summary>Submitted reviews (1)</summary>
 
@@ -191,6 +209,14 @@ My contributions are grouped by the repository where GitHub lists them. This com
 
 </details>
 
+<!-- profile:more-projects -->
+
+<!-- /profile:more-projects -->
+
 ## Shared commit history
 
 GitHub also finds my merged [mcp-use greeting-card commit](https://github.com/mcp-use/mcp-use/commit/999f047d3e3d8703daaf52fb9b9c0d1bdd7c451b) in two copies of the project. The identical commit appears in [akshay-hudev/mcp-use-test](https://github.com/akshay-hudev/mcp-use-test/commit/999f047d3e3d8703daaf52fb9b9c0d1bdd7c451b) and [airen3339/mcp-use-ts](https://github.com/airen3339/mcp-use-ts/commit/999f047d3e3d8703daaf52fb9b9c0d1bdd7c451b). The upstream index counts the original pull request once.
+
+<!-- profile:personal-projects -->
+
+<!-- /profile:personal-projects -->

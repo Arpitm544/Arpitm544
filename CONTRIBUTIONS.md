@@ -1,8 +1,10 @@
 # Open-source contributions
 
-The changes, proposals, bug reports, and reviews I’ve submitted to upstream projects. Last checked **4 December 2026**.
+The changes, proposals, bug reports, and reviews I’ve submitted to upstream projects. Pull requests refresh automatically. Other activity was last checked on **4 December 2026**.
 
+<!-- profile:summary -->
 **23 pull requests** (9 merged, 3 open, 11 closed without merge) · **15 issues** · **6 submitted reviews** across **9 repositories**.
+<!-- /profile:summary -->
 
 I’ve also linked my comments on individual issues and pull requests. A thread can appear under more than one heading when I contributed in more than one way.
 
@@ -12,6 +14,7 @@ I’ve also linked my comments on individual issues and pull requests. A thread 
 
 MCP tooling, the inspector, and the command-line client. My merged changes include graceful subscription shutdown, REPL screenshots, and OpenRouter support.
 
+<!-- profile:project mcp-use/mcp-use -->
 <details>
 <summary>Pull requests (18)</summary>
 
@@ -35,6 +38,7 @@ MCP tooling, the inspector, and the command-line client. My merged changes inclu
 - [#1403 feat: integrate OpenRouter as a first-class LLM provider (fixes #1402)](https://github.com/mcp-use/mcp-use/pull/1403) · merged
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Issues I opened (9)</summary>
@@ -96,8 +100,9 @@ Merged greeting-card change · [commit 999f047](https://github.com/mcp-use/mcp-u
 
 ## [accordproject/template-playground](https://github.com/accordproject/template-playground)
 
-Template editing and simulation. My two pull requests address lost undo history and request data that disappears from shared links.
+Template editing and simulation. My changes address lost undo history and request data that disappears from shared links.
 
+<!-- profile:project accordproject/template-playground -->
 <details>
 <summary>Pull requests (2)</summary>
 
@@ -105,6 +110,7 @@ Template editing and simulation. My two pull requests address lost undo history 
 - [#1008 fix(share): preserve Request JSON in shared links](https://github.com/accordproject/template-playground/pull/1008) · open
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Issues I opened (4)</summary>
@@ -132,12 +138,14 @@ Template editing and simulation. My two pull requests address lost undo history 
 
 My proposed change adds a review step for environment-specific overrides before a promotion.
 
+<!-- profile:project openchoreo/backstage-plugins -->
 <details>
 <summary>Pull requests (1)</summary>
 
 - [#843 fix: review environment overrides before project promotion](https://github.com/openchoreo/backstage-plugins/pull/843) · open
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Conversation comments (1)</summary>
@@ -150,12 +158,14 @@ My proposed change adds a review step for environment-specific overrides before 
 
 I proposed checking registry permissions before exposing the create and import actions.
 
+<!-- profile:project meshery/meshery -->
 <details>
 <summary>Pull requests (1)</summary>
 
 - [#19025 feat: implement RBAC gating for Create and Import Model actions](https://github.com/meshery/meshery/pull/19025) · closed without merge
 
 </details>
+<!-- /profile:project -->
 
 <details>
 <summary>Conversation comments (1)</summary>
@@ -168,16 +178,22 @@ I proposed checking registry permissions before exposing the create and import a
 
 I proposed fixes to HTTPS downloads from MinIO and the order in which flows are cleaned up.
 
+<!-- profile:project openml/openml-python -->
 <details>
 <summary>Pull requests (1)</summary>
 
 - [#1477 Fix: honor HTTPS for MinIO downloads; correct flow cleanup ordering; …](https://github.com/openml/openml-python/pull/1477) · closed without merge
 
 </details>
+<!-- /profile:project -->
 
 ## [fossasia/voxbento](https://github.com/fossasia/voxbento)
 
 I reported that a conflicting room sync could still erase booth participants and chat.
+
+<!-- profile:project fossasia/voxbento -->
+
+<!-- /profile:project -->
 
 <details>
 <summary>Issues I opened (1)</summary>
@@ -189,6 +205,10 @@ I reported that a conflicting room sync could still erase booth participants and
 ## [conda/rattler](https://github.com/conda/rattler)
 
 I reported a configuration serialization edge case in the Rust crates used by the Conda ecosystem.
+
+<!-- profile:project conda/rattler -->
+
+<!-- /profile:project -->
 
 <details>
 <summary>Issues I opened (1)</summary>
@@ -208,6 +228,10 @@ I reported a configuration serialization edge case in the Rust crates used by th
 
 Discussion of filter and must clauses in OpenSearch queries.
 
+<!-- profile:project openchoreo/openchoreo -->
+
+<!-- /profile:project -->
+
 <details>
 <summary>Conversation comments (1)</summary>
 
@@ -219,6 +243,10 @@ Discussion of filter and must clauses in OpenSearch queries.
 
 A pull request review on the ARM diagnostics implementation.
 
+<!-- profile:project PCMDI/pcmdi_metrics -->
+
+<!-- /profile:project -->
+
 <details>
 <summary>Submitted reviews (1)</summary>
 
@@ -226,8 +254,12 @@ A pull request review on the ARM diagnostics implementation.
 
 </details>
 
+<!-- profile:more-projects -->
+
+<!-- /profile:more-projects -->
+
 ## Live searches
 
-These GitHub searches update as I contribute. The index above records the public work I could verify under this account as of the date shown.
+These GitHub searches update as I contribute. They include records published after the original contribution inventory.
 
 [Authored pull requests](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AArpitm544+-user%3AArpitm544&type=pullrequests) · [Authored issues](https://github.com/search?q=is%3Aissue+is%3Apublic+author%3AArpitm544+-user%3AArpitm544&type=issues) · [Pull request reviews](https://github.com/search?q=is%3Apr+is%3Apublic+reviewed-by%3AArpitm544+-user%3AArpitm544&type=pullrequests)

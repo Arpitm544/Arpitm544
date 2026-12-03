@@ -1,0 +1,45 @@
+name: Refresh profile contributions
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync-profile.yml'
+      - 'scripts/**'
+
+concurrency:
+  group: profile-contribution-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - name: Read public pull requests and refresh the profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/sync_profile.py
+
+      - name: Publish changed contribution lists
+        run: |
+          git add -- README.md CONTRIBUTIONS.md COLLABORATIONS.md
+          if git diff --cached --quiet; then
+            echo "Public pull requests are up to date."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public pull request activity'
+          git push origin HEAD:main

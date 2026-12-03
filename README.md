@@ -22,10 +22,16 @@ Across 1,000 validation searches, the engine found an exact product match among 
 
 ## Open source
 
+<!-- profile:summary -->
 As of December 2026, my work across nine upstream projects includes **23 pull requests** (nine merged), **15 issues**, and **six code reviews**.
+<!-- /profile:summary -->
 
 - **mcp-use** merged my changes to unsubscribe cleanly when someone presses Ctrl+C in the CLI and to let people take screenshots from the interactive shell. [CLI fix](https://github.com/mcp-use/mcp-use/pull/1687) · [Screenshot support](https://github.com/mcp-use/mcp-use/pull/1592)
 - **Accord Project** · I reported that switching steps discarded the text editor’s undo history, then opened a fix to preserve it. [Bug report](https://github.com/accordproject/template-playground/issues/1040) · [Proposed fix](https://github.com/accordproject/template-playground/pull/1044)
 - **OpenChoreo** · I proposed showing environment overrides for review before promoting a project in Backstage. [Pull request](https://github.com/openchoreo/backstage-plugins/pull/843)
 
-[Browse my full contribution index by project →](https://github.com/Arpitm544/Arpitm544/blob/main/CONTRIBUTIONS.md)
+<!-- profile:recent -->
+
+<!-- /profile:recent -->
+
+[Browse my full contribution index by project →](https://github.com/Arpitm544/Arpitm544/blob/main/CONTRIBUTIONS.md) · [Other public contributions and personal projects](https://github.com/Arpitm544/Arpitm544/blob/main/COLLABORATIONS.md)
