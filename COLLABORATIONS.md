@@ -218,5 +218,125 @@ My contributions are grouped by the repository where GitHub lists them. This com
 GitHub also finds my merged [mcp-use greeting-card commit](https://github.com/mcp-use/mcp-use/commit/999f047d3e3d8703daaf52fb9b9c0d1bdd7c451b) in two copies of the project. The identical commit appears in [akshay-hudev/mcp-use-test](https://github.com/akshay-hudev/mcp-use-test/commit/999f047d3e3d8703daaf52fb9b9c0d1bdd7c451b) and [airen3339/mcp-use-ts](https://github.com/airen3339/mcp-use-ts/commit/999f047d3e3d8703daaf52fb9b9c0d1bdd7c451b). The upstream index counts the original pull request once.
 
 <!-- profile:personal-projects -->
+## Pull requests to my own projects
 
+<details>
+<summary>Arpitm544/LifeOS (20)</summary>
+
+- [#29 Add public privacy policy and terms pages for Google OAuth publishing](https://github.com/Arpitm544/LifeOS/pull/29) · merged
+- [#23 Add illustrated LifeOS project guide](https://github.com/Arpitm544/LifeOS/pull/23) · merged
+- [#22 feat: voice agent, voice rate limit, auth layout and UI updates](https://github.com/Arpitm544/LifeOS/pull/22) · merged
+- [#21 feat: Google Calendar sync, week view, onboarding, quick add and rela…](https://github.com/Arpitm544/LifeOS/pull/21) · merged
+- [#20 feat: import tasks from a photo](https://github.com/Arpitm544/LifeOS/pull/20) · merged
+- [#19 Revert "feat: import events from an .ics calendar file"](https://github.com/Arpitm544/LifeOS/pull/19) · merged
+- [#18 feat: import events from an .ics calendar file](https://github.com/Arpitm544/LifeOS/pull/18) · merged
+- [#16 feat: show agent steps in chat](https://github.com/Arpitm544/LifeOS/pull/16) · merged
+- [#15 feat: add proactive morning brief and nudges](https://github.com/Arpitm544/LifeOS/pull/15) · merged
+- [#14 feat: add multilingual voice chat](https://github.com/Arpitm544/LifeOS/pull/14) · merged
+- [#13 feat: add syllabus-to-plan import](https://github.com/Arpitm544/LifeOS/pull/13) · merged
+- [#12 Add chat onboarding and configurable LLM providers](https://github.com/Arpitm544/LifeOS/pull/12) · merged
+- [#11 feat: redesign LifeOS interface](https://github.com/Arpitm544/LifeOS/pull/11) · merged
+- [#10 feat(backend): add Groq Cloud tool-use adapter](https://github.com/Arpitm544/LifeOS/pull/10) · merged
+- [#7 Backend](https://github.com/Arpitm544/LifeOS/pull/7) · merged
+- [#6 feat: add Clerk authentication and protected workspace](https://github.com/Arpitm544/LifeOS/pull/6) · merged
+- [#5 feat: implement Personal Orbit frontend](https://github.com/Arpitm544/LifeOS/pull/5) · merged
+- [#4 docs: address Clerk authentication review feedback](https://github.com/Arpitm544/LifeOS/pull/4) · merged
+- [#3 docs: use Clerk for authentication](https://github.com/Arpitm544/LifeOS/pull/3) · merged
+- [#2 docs: use Clerk for authentication](https://github.com/Arpitm544/LifeOS/pull/2) · closed without merge
+
+</details>
+
+<details>
+<summary>Arpitm544/Research-Brief-Builder (16)</summary>
+
+- [#20 Fix formatting of Claude test video link](https://github.com/Arpitm544/Research-Brief-Builder/pull/20) · merged
+- [#19 Fix Claude test video link in README](https://github.com/Arpitm544/Research-Brief-Builder/pull/19) · merged
+- [#18 Readme claude video](https://github.com/Arpitm544/Research-Brief-Builder/pull/18) · merged
+- [#17 Add testing video section to README](https://github.com/Arpitm544/Research-Brief-Builder/pull/17) · merged
+- [#16 Add testing section for Claude in README](https://github.com/Arpitm544/Research-Brief-Builder/pull/16) · merged
+- [#15 Improve fetch source missing URL errors](https://github.com/Arpitm544/Research-Brief-Builder/pull/15) · merged
+- [#14 Route requests by URL presence](https://github.com/Arpitm544/Research-Brief-Builder/pull/14) · merged
+- [#12 Prevent duplicate assistant replies](https://github.com/Arpitm544/Research-Brief-Builder/pull/12) · merged
+- [#11 Codex/duplicate tool call guard](https://github.com/Arpitm544/Research-Brief-Builder/pull/11) · merged
+- [#10 Improve chat brief handoff and search guidance](https://github.com/Arpitm544/Research-Brief-Builder/pull/10) · merged
+- [#9 Brief handoff format](https://github.com/Arpitm544/Research-Brief-Builder/pull/9) · merged
+- [#8 /issue 7 brief handoff format](https://github.com/Arpitm544/Research-Brief-Builder/pull/8) · merged
+- [#6 Replace Brave search with Browserbase](https://github.com/Arpitm544/Research-Brief-Builder/pull/6) · merged
+- [#4 Document local server run commands](https://github.com/Arpitm544/Research-Brief-Builder/pull/4) · merged
+- [#3 Improve brief evidence budgets, source retrieval, and React structure](https://github.com/Arpitm544/Research-Brief-Builder/pull/3) · merged
+- [#1 Build research brief builder MVP with MCP tools and views](https://github.com/Arpitm544/Research-Brief-Builder/pull/1) · merged
+
+</details>
+
+<details>
+<summary>Arpitm544/Semantic-Product-Search-Engine (54)</summary>
+
+- [#57 Simplify the search quality report](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/57) · merged
+- [#56 Refresh the Semantic landing page](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/56) · merged
+- [#55 Automate tested main deployments on Vultr](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/55) · merged
+- [#54 Release guided shopping in live Product Search](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/54) · merged
+- [#53 Release interactive Search Lab](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/53) · merged
+- [#52 Fix error-analysis ranking cache invalidation](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/52) · merged
+- [#51 Fix learned-ranker fallback and cache provenance](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/51) · merged
+- [#50 Fix application search, shopping, and tuning regressions](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/50) · merged
+- [#49 Clarify dashboard recovery and search controls](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/49) · merged
+- [#48 Verify Clerk's exact Vercel proxy issuer](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/48) · merged
+- [#47 Restore Clerk verification behind the Vercel proxy](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/47) · merged
+- [#46 Save search pipeline and app updates](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/46) · merged
+- [#45 Add offline search error analysis](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/45) · merged
+- [#44 Add the learning-to-rank experiment](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/44) · merged
+- [#43 Upgrade Clerk for Vercel production auto-proxy](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/43) · merged
+- [#42 Add system observability and catalog image imports](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/42) · merged
+- [#41 Add search suggestions while typing](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/41) · merged
+- [#40 Make the price filter opt-in](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/40) · merged
+- [#39 Explain why each search result ranked where it did](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/39) · merged
+- [#38 Add smart query filters for price, brand and color](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/38) · merged
+- [#37 Add search quality dashboard](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/37) · merged
+- [#36 Improve frontend loading, colors, and asset delivery](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/36) · merged
+- [#35 Show illustrations and Amazon links for catalog products](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/35) · merged
+- [#34 Redesign the dashboard](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/34) · merged
+- [#33 Send sign-in to the Dashboard, add a Dashboard button, simplify hero CTAs](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/33) · merged
+- [#32 Keep landing hero text readable and clear of the products](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/32) · merged
+- [#31 Build the frontend in CI, cache dependencies, and gate deploys on CI](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/31) · merged
+- [#30 Rank every shop's candidates and drop unrelated results](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/30) · merged
+- [#29 Accept Atlas index definitions that include server defaults](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/29) · merged
+- [#28 Add free online-shop search across eBay and independent stores](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/28) · merged
+- [#27 Apply only the preference filters each search source has data for](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/27) · merged
+- [#26 Cap alert SerpApi usage and release the model lock during Atlas queries](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/26) · merged
+- [#25 Keep serving search while the catalog is being imported](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/25) · merged
+- [#24 Atlas vector retrieval and Render backend deployment](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/24) · merged
+- [#23 Add Shopify semantic search integration and Atlas catalog retrieval](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/23) · closed without merge
+- [#22 Optimize 3D model loading, rendering, and caching](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/22) · merged
+- [#21 Feature/personal dashboard](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/21) · merged
+- [#20 Fix/account search UI bugs](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/20) · merged
+- [#19 Feature/collections preferences comparisons alerts](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/19) · merged
+- [#18 Add private product wishlists backed by MongoDB](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/18) · merged
+- [#17 Secure workspace routes and APIs and update frontend dependencies](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/17) · merged
+- [#16 Add Clerk authentication with sign-in and sign-up flows](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/16) · merged
+- [#15 Dark mode](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/15) · merged
+- [#14 Add automatic pull request labels](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/14) · merged
+- [#13 Migrate frontend to TypeScript and Tailwind with resilient 3D previews](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/13) · merged
+- [#12 Google product search api](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/12) · merged
+- [#11 Cleanup unncerray codes](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/11) · merged
+- [#10 Reorganize search application and remove live marketplace API integrations](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/10) · merged
+- [#9 Semantic search package rename](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/9) · merged
+- [#7 Add interactive semantic search story](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/7) · merged
+- [#6 Add standalone Semantic landing page foundation](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/6) · merged
+- [#5 Rename dense search package to semantic](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/5) · merged
+- [#4 Remove bm25 length normalization](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/4) · merged
+- [#3 docs: add beginner study notes and module run guide](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/3) · merged
+
+</details>
+
+<details>
+<summary>Arpitm544/TaskNest (6)</summary>
+
+- [#7 Render homepage while session check runs](https://github.com/Arpitm544/TaskNest/pull/7) · merged
+- [#6 Remove scheduled database check workflow](https://github.com/Arpitm544/TaskNest/pull/6) · merged
+- [#5 Preserve task collection path in Vercel proxy](https://github.com/Arpitm544/TaskNest/pull/5) · merged
+- [#4 Configure Vercel frontend routing to deployed backend](https://github.com/Arpitm544/TaskNest/pull/4) · merged
+- [#2 Migrate to Supabase and improve task workflows and UI](https://github.com/Arpitm544/TaskNest/pull/2) · merged
+- [#1 Master](https://github.com/Arpitm544/TaskNest/pull/1) · closed without merge
+
+</details>
 <!-- /profile:personal-projects -->

@@ -23,7 +23,7 @@ MCP tooling, the inspector, and the command-line client. My merged changes inclu
 - [#1760 Feat/inspector multi session chat](https://github.com/mcp-use/mcp-use/pull/1760) · closed without merge
 - [#1759 Feat/topbar buttons styling](https://github.com/mcp-use/mcp-use/pull/1759) · closed without merge
 - [#1687 fix(cli): cleanly unsubscribe on Ctrl+C (SIGINT)](https://github.com/mcp-use/mcp-use/pull/1687) · merged
-- [#1671 Fix: Synchronous Widget Props API & Strict Iframe Origin Security](https://github.com/mcp-use/mcp-use/pull/1671) · closed without merge
+- [#1671 Fix: Synchronous Widget Props API &amp; Strict Iframe Origin Security](https://github.com/mcp-use/mcp-use/pull/1671) · closed without merge
 - [#1659 feat(greeting-card): migrate greeting-card resource to React widget tool](https://github.com/mcp-use/mcp-use/pull/1659) · merged
 - [#1594 \[Fix\] Auto-inject postMessage readiness signal into programmatic mcpApps widgets](https://github.com/mcp-use/mcp-use/pull/1594) · closed without merge
 - [#1592 refactor: centralize screenshot handling and add REPL screenshot support](https://github.com/mcp-use/mcp-use/pull/1592) · merged
