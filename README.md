@@ -5,20 +5,40 @@
   <img src="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/masthead-light.png" alt="Arpit Maurya — Systems and backend engineering, Bengaluru" width="100%">
 </picture>
 
-I build backend services in Go and use Python to find out where systems slow down or give the wrong answer. Some of my favorite engineering work happens on an 8 GB Mac, where every extra copy and every repeated computation has a measurable cost.
+I build backend services in Go. My favorite Python experiments start with something I can reproduce on my 8 GB Mac, like a slow decoder or a training run that changes course after a restart.
 
-[Portfolio](https://arpit-maurya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/arpit-maurya-741996313/) · [Contribution index](https://github.com/Arpitm544/Arpitm544/blob/main/CONTRIBUTIONS.md)
+[Portfolio](https://arpit-maurya.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/arpit-maurya-741996313/) · [Open-source contributions](https://github.com/Arpitm544/Arpitm544/blob/main/CONTRIBUTIONS.md)
 
-## Projects
+## InferBench · How much work does a decoder repeat?
 
-**TaskNest** · Go, PostgreSQL<br>
-I built the backend for a team workspace where people can invite a teammate, assign a milestone, and review the work they get back. The API routes are a short way to see how those pieces fit together. [Repository](https://github.com/Arpitm544/TaskNest) · [API routes](https://github.com/Arpitm544/TaskNest/blob/main/backend/routes/routes.go)
+My first decoder processed the entire prefix each time it generated a token. I wrote a second one that reused the attention keys and values. On my Mac, Qwen2.5-0.5B-Instruct generated the same tokens in **about a third of the time**. I repeated the benchmark from a fresh checkout.
 
-**InferBench** · Python, PyTorch, Apple Silicon<br>
-How much time does a language model spend repeating work? I compared two decoding loops on Qwen2.5-0.5B. Reusing the attention keys and values made generation **3.04× faster** in my benchmark and produced the same tokens with greedy decoding. [Benchmark report](https://github.com/Arpitm544/InferBench/blob/main/RESEARCH_REPORT.md)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-mobile-dark.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-dark.png">
+  <img src="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-light.png" alt="Mean decoding time without and with KV caching. Original run, 4.62 to 1.52 seconds. Repeat run, 3.63 to 1.21 seconds." width="100%">
+</picture>
+
+[Read the original results](https://github.com/Arpitm544/InferBench/blob/5e91766808b49ce9a79ab344458dfd25a2fda96d/RESEARCH_REPORT.md#71-kv-cache-comparison) · [See the repeat run](https://github.com/Arpitm544/InferBench/blob/5e91766808b49ce9a79ab344458dfd25a2fda96d/README.md#fresh-checkout-benchmark-results) · [Run it yourself](https://github.com/Arpitm544/InferBench#reproduce-the-kv-cache-result)
+
+## More projects
+
+**TaskNest** · Go, PostgreSQL, React<br>
+I built the backend for a student workspace. Follow a milestone from assignment to submission and review in the Go routes, or try it with a teammate. [Open TaskNest](https://web.tasknest.tech/) · [Read the API routes](https://github.com/Arpitm544/TaskNest/blob/main/backend/routes/routes.go)
 
 **Semantic Product Search** · Retrieval and ranking<br>
-Across 1,000 validation searches, the engine found an exact product match among its candidates 95.3% of the time. Yet 20.9% of searches had no exact match in the top five. That gap gave me a reason to look more closely at ranking. [Error analysis](https://github.com/Arpitm544/Semantic-Product-Search-Engine/blob/main/docs/error-analysis.md)
+A search for “face masks without ear loops” ranked a mask *with* ear loops first. The first exact match was sixth. I traced failures like this across 1,000 validation searches to see where ranking went wrong. [Explore the quality report](https://semantic-product-search-frontend.vercel.app/quality) · [Read the error analysis](https://github.com/Arpitm544/Semantic-Product-Search-Engine/blob/main/docs/error-analysis.md#2-why-searches-fail)
+
+**ML Training Reliability** · PyTorch debugging challenge<br>
+Pause training after three steps. Reload the exact same model weights. After three more steps, the weights differ from an uninterrupted run. What did the checkpoint miss? [Inspect the broken checkpoint](https://github.com/Arpitm544/ml-training-reliability/blob/main/challenges/broken_checkpoint_resume/broken.py)
+
+<details>
+<summary>Reveal what the checkpoint needs</summary>
+
+Adam remembers earlier gradients. The learning-rate scheduler counts steps. This test also adds random noise to each batch. I save the optimizer, scheduler, epoch, and random-number-generator state alongside the weights so the resumed run can take the same next step. [Read the fix](https://github.com/Arpitm544/ml-training-reliability/blob/main/challenges/broken_checkpoint_resume/solution.py) · [Compare the two runs in the test](https://github.com/Arpitm544/ml-training-reliability/blob/main/challenges/broken_checkpoint_resume/test_correctness.py)
+
+</details>
 
 ## Open source
 
