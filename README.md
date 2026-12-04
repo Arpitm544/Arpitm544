@@ -50,9 +50,9 @@ My work across **9 upstream projects** includes **23 pull requests** (9 merged),
 <!-- profile:recent -->
 ### Recent public pull requests
 
+- Opened 04 Dec 2026 · [Arpitm544/InferBench#1 Add a lightweight comparison against Transformers generation](https://github.com/Arpitm544/InferBench/pull/1)
+- Merged 03 Dec 2026 · [Arpitm544/Semantic-Product-Search-Engine#58 Document setup and how to reproduce search results](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/58)
 - Merged 30 Nov 2026 · [Arpitm544/Semantic-Product-Search-Engine#57 Simplify the search quality report](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/57)
-- Merged 26 Nov 2026 · [Arpitm544/Semantic-Product-Search-Engine#56 Refresh the Semantic landing page](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/56)
-- Merged 26 Nov 2026 · [Arpitm544/TaskNest#7 Render homepage while session check runs](https://github.com/Arpitm544/TaskNest/pull/7)
 <!-- /profile:recent -->
 
 [Browse my full contribution index by project →](https://github.com/Arpitm544/Arpitm544/blob/main/CONTRIBUTIONS.md) · [Other public contributions and personal projects](https://github.com/Arpitm544/Arpitm544/blob/main/COLLABORATIONS.md)

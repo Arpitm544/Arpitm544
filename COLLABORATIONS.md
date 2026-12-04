@@ -203,6 +203,13 @@ GitHub also finds my merged [mcp-use greeting-card commit](https://github.com/mc
 ## Pull requests to my own projects
 
 <details>
+<summary>Arpitm544/InferBench (1)</summary>
+
+- [#1 Add a lightweight comparison against Transformers generation](https://github.com/Arpitm544/InferBench/pull/1) · open
+
+</details>
+
+<details>
 <summary>Arpitm544/LifeOS (20)</summary>
 
 - [#29 Add public privacy policy and terms pages for Google OAuth publishing](https://github.com/Arpitm544/LifeOS/pull/29) · merged
@@ -251,8 +258,9 @@ GitHub also finds my merged [mcp-use greeting-card commit](https://github.com/mc
 </details>
 
 <details>
-<summary>Arpitm544/Semantic-Product-Search-Engine (54)</summary>
+<summary>Arpitm544/Semantic-Product-Search-Engine (55)</summary>
 
+- [#58 Document setup and how to reproduce search results](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/58) · merged
 - [#57 Simplify the search quality report](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/57) · merged
 - [#56 Refresh the Semantic landing page](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/56) · merged
 - [#55 Automate tested main deployments on Vultr](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/55) · merged
