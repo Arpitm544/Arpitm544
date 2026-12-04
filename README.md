@@ -1,4 +1,9 @@
-# Hi, I’m Arpit
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/arpit-sketch-mobile-dark.jpg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/arpit-sketch-mobile-light.jpg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/arpit-sketch-dark.jpg">
+  <img src="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/arpit-sketch-light.jpg" alt="Arpit Maurya, systems and backend, Bengaluru. An ink sketch of a laptop, a pencil and a filter-coffee tumbler." width="100%">
+</picture>
 
 I’m a backend developer in Bengaluru. I write Go for projects like TaskNest. Lately I’ve been using Python to see how much I can get out of the 8 GB Mac on my desk.
 
@@ -8,12 +13,12 @@ I’m a backend developer in Bengaluru. I write Go for projects like TaskNest. L
 
 I wrote two decoding loops for Qwen2.5-0.5B-Instruct. The first went back over the whole prompt and every token it had generated so far. The second saved the attention keys and values between steps. Both picked the same tokens with greedy decoding.
 
-Here’s how long generation took on average.
-
-| Run | No cache | With KV cache |
-| --- | ---: | ---: |
-| Original | 4.62 s | 1.52 s |
-| Repeat | 3.63 s | 1.21 s |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-notes-mobile-dark.png">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-notes-mobile-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-notes-dark.png">
+  <img src="https://raw.githubusercontent.com/Arpitm544/Arpitm544/main/assets/inferbench-notes-light.png" alt="KV caching cut mean decoding time from 4.62 to 1.52 seconds in the original run and from 3.63 to 1.21 seconds in the repeat." width="100%">
+</picture>
 
 My first attempt at the repeat ran out of memory. I had another model training on the same Mac. I paused it and ran each experiment on its own. [Original measurements](https://github.com/Arpitm544/InferBench/blob/5e91766808b49ce9a79ab344458dfd25a2fda96d/RESEARCH_REPORT.md#71-kv-cache-comparison) · [Notes from the repeat](https://github.com/Arpitm544/InferBench/blob/5e91766808b49ce9a79ab344458dfd25a2fda96d/README.md#fresh-checkout-benchmark-results) · [Run the benchmark](https://github.com/Arpitm544/InferBench#reproduce-the-kv-cache-result)
 
