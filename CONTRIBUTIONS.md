@@ -3,7 +3,7 @@
 The changes, proposals, bug reports, and reviews I’ve submitted to upstream projects. Pull requests, issues I open, and submitted PR reviews refresh automatically every 15 minutes. The comment and commit archive was last checked on **4 December 2026**.
 
 <!-- profile:summary -->
-**23 pull requests** (9 merged, 3 open, 11 closed without merge) · **15 issues** · **6 submitted reviews** across **9 repositories**.
+**23 pull requests** (10 merged, 2 open, 11 closed without merge) · **15 issues** · **6 submitted reviews** across **9 repositories**.
 <!-- /profile:summary -->
 
 I’ve also linked my comments on individual issues and pull requests. A thread can appear under more than one heading when I contributed in more than one way.
@@ -85,7 +85,7 @@ Template editing and simulation. My changes address lost undo history and reques
 <summary>Pull requests (2)</summary>
 
 - [#1044 fix(design-v2): preserve Text undo history across step navigation](https://github.com/accordproject/template-playground/pull/1044) · open
-- [#1008 fix(share): preserve Request JSON in shared links](https://github.com/accordproject/template-playground/pull/1008) · open
+- [#1008 fix(share): preserve Request JSON in shared links](https://github.com/accordproject/template-playground/pull/1008) · merged
 
 </details>
 <!-- /profile:project -->
@@ -234,7 +234,7 @@ These GitHub searches update as I contribute. They include records published aft
 
 - [#1040 bug(design-v2): Text editor loses undo history when switching steps](https://github.com/accordproject/template-playground/issues/1040) · open
 
-- [#1007 Shared links reset Request JSON to CounterRequest](https://github.com/accordproject/template-playground/issues/1007) · open
+- [#1007 Shared links reset Request JSON to CounterRequest](https://github.com/accordproject/template-playground/issues/1007) · closed
 
 
 </details>

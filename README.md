@@ -40,7 +40,7 @@ Adam keeps a history of the gradients. The scheduler tracks the learning rate, a
 ## Open source
 
 <!-- profile:summary -->
-My work across **9 upstream projects** includes **23 pull requests** (9 merged), **15 issues**, and **6 code reviews**.
+My work across **9 upstream projects** includes **23 pull requests** (10 merged), **15 issues**, and **6 code reviews**.
 <!-- /profile:summary -->
 
 - **mcp-use** merged my changes to unsubscribe cleanly when someone presses Ctrl+C in the CLI and to let people take screenshots from the interactive shell. [CLI fix](https://github.com/mcp-use/mcp-use/pull/1687) · [Screenshot support](https://github.com/mcp-use/mcp-use/pull/1592)
@@ -50,9 +50,9 @@ My work across **9 upstream projects** includes **23 pull requests** (9 merged),
 <!-- profile:recent -->
 ### Recent public pull requests
 
+- Merged 17 Dec 2026 · [accordproject/template-playground#1008 fix(share): preserve Request JSON in shared links](https://github.com/accordproject/template-playground/pull/1008)
 - Opened 04 Dec 2026 · [Arpitm544/InferBench#1 Add a lightweight comparison against Transformers generation](https://github.com/Arpitm544/InferBench/pull/1)
 - Merged 03 Dec 2026 · [Arpitm544/Semantic-Product-Search-Engine#58 Document setup and how to reproduce search results](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/58)
-- Merged 30 Nov 2026 · [Arpitm544/Semantic-Product-Search-Engine#57 Simplify the search quality report](https://github.com/Arpitm544/Semantic-Product-Search-Engine/pull/57)
 <!-- /profile:recent -->
 
 [Browse my full contribution index by project →](https://github.com/Arpitm544/Arpitm544/blob/main/CONTRIBUTIONS.md) · [Other public contributions and personal projects](https://github.com/Arpitm544/Arpitm544/blob/main/COLLABORATIONS.md)
