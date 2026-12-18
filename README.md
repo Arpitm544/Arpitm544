@@ -40,7 +40,7 @@ Adam keeps a history of the gradients. The scheduler tracks the learning rate, a
 ## Open source
 
 <!-- profile:summary -->
-My work across **9 upstream projects** includes **23 pull requests** (10 merged), **15 issues**, and **6 code reviews**.
+My work across **10 upstream projects** includes **23 pull requests** (10 merged), **15 issues**, and **6 code reviews**.
 <!-- /profile:summary -->
 
 - **mcp-use** merged my changes to unsubscribe cleanly when someone presses Ctrl+C in the CLI and to let people take screenshots from the interactive shell. [CLI fix](https://github.com/mcp-use/mcp-use/pull/1687) · [Screenshot support](https://github.com/mcp-use/mcp-use/pull/1592)

@@ -3,7 +3,7 @@
 The changes, proposals, bug reports, and reviews I’ve submitted to upstream projects. Pull requests, issues I open, and submitted PR reviews refresh automatically every 15 minutes. The comment and commit archive was last checked on **4 December 2026**.
 
 <!-- profile:summary -->
-**23 pull requests** (10 merged, 2 open, 11 closed without merge) · **15 issues** · **6 submitted reviews** across **9 repositories**.
+**23 pull requests** (10 merged, 2 open, 11 closed without merge) · **15 issues** · **6 submitted reviews** across **10 repositories**.
 <!-- /profile:summary -->
 
 I’ve also linked my comments on individual issues and pull requests. A thread can appear under more than one heading when I contributed in more than one way.
@@ -109,12 +109,7 @@ Template editing and simulation. My changes address lost undo history and reques
 My proposed change adds a review step for environment-specific overrides before a promotion.
 
 <!-- profile:project openchoreo/backstage-plugins -->
-<details>
-<summary>Pull requests (1)</summary>
 
-- [#843 fix: review environment overrides before project promotion](https://github.com/openchoreo/backstage-plugins/pull/843) · open
-
-</details>
 <!-- /profile:project -->
 
 <details>
@@ -210,7 +205,14 @@ A pull request review on the ARM diagnostics implementation.
 
 
 <!-- profile:more-projects -->
+## [openriti-platform/backstage-plugins](https://github.com/openriti-platform/backstage-plugins)
 
+<details>
+<summary>Pull requests (1)</summary>
+
+- [#843 fix: review environment overrides before project promotion](https://github.com/openriti-platform/backstage-plugins/pull/843) · open
+
+</details>
 <!-- /profile:more-projects -->
 
 ## Live searches
